@@ -15,12 +15,7 @@ I build Windows desktop apps and business systems that turn spreadsheet-heavy wo
 | [**GPOCasebook**](https://github.com/afrfuniverse/gpocasebook) | Investigate Group Policy failures on Windows. Compare before-and-after captures and export an offline evidence report. | [Microsoft Store](https://apps.microsoft.com/detail/9N6D294Z5PMZ) · [Demo](https://youtu.be/UiXlY1ROzfM) |
 | [**AFRF Cashbook Lite**](https://github.com/afrfuniverse/afrf-cashbook-lite) | Record cash receipts and payments offline, track balances by currency, and export filtered reports to Excel. | [Microsoft Store](https://apps.microsoft.com/detail/9P256QR4DXKQ) · [Demo](https://youtu.be/v4RI3hX917w) |
 | [**AFRF Backup Verify**](https://github.com/afrfuniverse/afrf-backup-verify) | Compare an original folder with its backup, flag missing or changed files, and check for damage in supported formats. | [Microsoft Store](https://apps.microsoft.com/detail/9MVT2078XCW2) · [Demo](https://youtu.be/AWULw6d47NA) |
-
-### Coming soon · AFRF PeopleDesk
-
-An offline Windows workspace for personnel records, attendance, employment contracts, and payroll preparation. It includes contract and letter templates, PDF and Excel exports, encrypted backups, and English, Persian, Turkish, Russian, and Arabic interfaces. Planned as a free Microsoft Store download.
-
-[Product page and tutorials](https://github.com/afrfuniverse/afrf-peopledesk) · [English teaser](https://www.youtube.com/shorts/k8I2-XgQqOo) · [تیزر فارسی](https://www.youtube.com/shorts/k5QlSPfGSdE)
+| [**AFRF PeopleDesk**](https://github.com/afrfuniverse/afrf-peopledesk) | Manage personnel, track attendance, and prepare payroll offline. Design printable contracts with a summary of base pay and selected benefits. | [Microsoft Store](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [Tutorials](https://github.com/afrfuniverse/afrf-peopledesk#teasers-and-tutorials) |
 
 ## Business systems
 
