@@ -6,7 +6,7 @@
 
 I build Windows desktop apps and business systems that turn spreadsheet-heavy work into clear, repeatable workflows. My work covers the full path from understanding an operation to designing, shipping, and running the software it depends on.
 
-[LinkedIn](https://www.linkedin.com/in/alireza-foroughifar/) · [YouTube tutorials](https://www.youtube.com/@alirezaforoughifar) · [Public repositories](https://github.com/afrfuniverse?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/alireza-foroughifar/) · [YouTube tutorials](https://www.youtube.com/@alirezaforoughifar) · [Public repositories](https://github.com/afrfuniverse?tab=repositories) · [💖 Sponsor my work](https://github.com/sponsors/afrfuniverse)
 
 ## Free Windows apps
 
