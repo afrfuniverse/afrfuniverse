@@ -1,4 +1,4 @@
-<img src="assets/afrf-universe-header.webp" alt="AFRF Universe wordmark beside a stack of machined metal plates" width="100%">
+<img src="assets/afrf-universe-riff.webp" alt="AFRF Universe logo beside RIFF, a smiling robot waving from a datacenter aisle" width="100%">
 
 # Alireza Foroughifar
 
