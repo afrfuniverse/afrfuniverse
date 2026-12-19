@@ -16,6 +16,7 @@ I build Windows desktop apps and business systems that turn spreadsheet-heavy wo
 | [**AFRF Cashbook Lite**](https://github.com/afrfuniverse/afrf-cashbook-lite) | Record cash receipts and payments offline, track balances by currency, and export filtered reports to Excel. | [Microsoft Store](https://apps.microsoft.com/detail/9P256QR4DXKQ) · [Demo](https://youtu.be/v4RI3hX917w) |
 | [**AFRF Backup Verify**](https://github.com/afrfuniverse/afrf-backup-verify) | Compare an original folder with its backup, flag missing or changed files, and check for damage in supported formats. | [Microsoft Store](https://apps.microsoft.com/detail/9MVT2078XCW2) · [Demo](https://youtu.be/AWULw6d47NA) |
 | [**AFRF PeopleDesk**](https://github.com/afrfuniverse/afrf-peopledesk) | Manage personnel, track attendance, and prepare payroll offline. Design printable contracts with a summary of base pay and selected benefits. | [Microsoft Store](https://apps.microsoft.com/detail/9NHQNH5TD9F5) · [Tutorials](https://github.com/afrfuniverse/afrf-peopledesk#teasers-and-tutorials) |
+| [**AFRF Living Desk**](https://github.com/afrfuniverse/afrf-living-desk) | Choose from three interactive Windows wallpapers. Sync the lighting with your clock or grow a floating town with a focus timer. | [Microsoft Store](https://apps.microsoft.com/detail/9N4KHK8NSLSP) · [Portable ZIP](https://github.com/afrfuniverse/afrf-living-desk/releases/download/v0.1.2/AFRF-Living-Desk-0.1.2-win-x64.zip) |
 
 ## Business systems
 
